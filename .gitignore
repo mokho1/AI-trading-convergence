@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.env
+unused_docs/
+z_not_used/
+old_profiles/
+*.zip
+
+Untitled0.ipynb

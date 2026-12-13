@@ -1,0 +1,41 @@
+{
+  "return_quantile": 0.05,
+  "confidence_level": 0.95,
+  "forecast_horizon_sessions": 1,
+  "portfolio_weights": {
+    "QQQ": 0.1,
+    "SPY": 0.15,
+    "TLT": 0.25,
+    "GLD": 0.25,
+    "LQD": 0.25
+  },
+  "model_output_units": "portfolio return in percentage points",
+  "var_as_loss_in_decimal": "-model_output / 100",
+  "feature_order": {
+    "baseline": [
+      "next_vol_QQQ",
+      "next_vol_SPY",
+      "next_vol_TLT",
+      "next_vol_GLD",
+      "next_vol_LQD",
+      "spread_bps_GLD",
+      "spread_bps_LQD",
+      "spread_bps_QQQ",
+      "spread_bps_SPY",
+      "spread_bps_TLT"
+    ],
+    "convergence_aware": [
+      "next_vol_QQQ",
+      "next_vol_SPY",
+      "next_vol_TLT",
+      "next_vol_GLD",
+      "next_vol_LQD",
+      "spread_bps_GLD",
+      "spread_bps_LQD",
+      "spread_bps_QQQ",
+      "spread_bps_SPY",
+      "spread_bps_TLT",
+      "convergence_score"
+    ]
+  }
+}

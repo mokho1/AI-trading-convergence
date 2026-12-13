@@ -1,0 +1,3 @@
+model,learning_rate,best_epoch,validation_pinball_loss,validation_breach_rate,validation_avg_breach_size,high_score_cutoff,validation_high_score_sessions,validation_high_score_breaches,validation_high_score_pinball_loss,validation_high_score_avg_breach_size
+baseline,0.0001,149,0.0005151,0.06759,0.002291,0.3383,99,7,0.0005723,0.003064
+convergence_aware,0.0001,79,0.0005196,0.07407,0.002188,0.3383,99,7,0.0005647,0.002901
